@@ -1,0 +1,50 @@
+[
+  {
+    "Name": "ADMIN",
+    "Password": "3c40c6aa6ba3d848f7d784c7028ef018917f0111b2ee0fdeebcb8d863cf2e516",
+    "IsBlocked": false,
+    "Limitation": false,
+    "MinLength": 0,
+    "RequireDigits": false,
+    "RequireLetters": false,
+    "RequireLowercase": false,
+    "RequireSpecials": false,
+    "UseBiometry": false
+  },
+  {
+    "Name": "anastasya",
+    "Password": "3f7c54571faee024e3fd68603c5c95f6a4c8ef73a398840b974f3f57737a116f",
+    "IsBlocked": false,
+    "Limitation": false,
+    "MinLength": 0,
+    "RequireDigits": false,
+    "RequireLetters": false,
+    "RequireLowercase": false,
+    "RequireSpecials": false,
+    "UseBiometry": true
+  },
+  {
+    "Name": "dmitriy",
+    "Password": "3c40c6aa6ba3d848f7d784c7028ef018917f0111b2ee0fdeebcb8d863cf2e516",
+    "IsBlocked": false,
+    "Limitation": false,
+    "MinLength": 0,
+    "RequireDigits": false,
+    "RequireLetters": false,
+    "RequireLowercase": false,
+    "RequireSpecials": false,
+    "UseBiometry": true
+  },
+  {
+    "Name": "test",
+    "Password": "9f86d081884c7d659a2feaa0c55ad015a3bf4f1b2b0b822cd15d6c15b0f00a08",
+    "IsBlocked": false,
+    "Limitation": false,
+    "MinLength": 0,
+    "RequireDigits": false,
+    "RequireLetters": false,
+    "RequireLowercase": false,
+    "RequireSpecials": false,
+    "UseBiometry": false
+  }
+]
